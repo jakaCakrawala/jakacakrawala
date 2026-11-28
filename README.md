@@ -1,83 +1,99 @@
-# Hi, I'm Jaka Cakrawala 👋
 
-### Software Engineer | Backend Development | Fintech Systems
+<h1 align="center">Hi 👋, I'm Jaka Cakrawala</h1>
 
-I'm a Software Engineer based in Bandung, Indonesia,
-specializing in backend development, API integrations,
-and scalable financial technology systems.
+<h3 align="center">
+Backend Engineer | Distributed Systems | FinTech
+</h3>
 
-Currently working as a Software Engineer at JULO,
-contributing to backend services that support
-customer onboarding, underwriting, and financial
-platform integrations.
+<p align="center">
+Building scalable, reliable, and maintainable software.
+</p>
 
-## 💻 Technical Skills
+---
 
-**Languages**
-- Python
-- Go
-- PHP
-- JavaScript
+## About Me
 
-**Backend & Frameworks**
-- Django
-- Django REST Framework
-- RESTful APIs
-- Microservices
-- Celery
+I'm a Software Engineer with 7+ years of experience
+building backend systems, financial technology platforms,
+distributed services, and cloud infrastructure.
 
-**Databases & Messaging**
-- PostgreSQL
-- MySQL
-- BigQuery
-- Redis
-- RabbitMQ
+- Software Engineer II at JULO
+- Based in Bandung, Indonesia
+- Focused on Python, Go, and Backend Engineering
+- Interested in System Design, DevOps, and AI Engineering
+- Experienced in production systems and automation
 
-**Cloud & DevOps**
-- Docker
-- AWS
-- Google Cloud Platform
-- Linux
-- Nginx
-- Jenkins
-- CI/CD
+## Engineering Impact
 
-**Monitoring & Tools**
-- Datadog
-- Sentry
-- OpenSearch
-- Git
+- Improved regulatory reporting reliability from 5% to 95%.
+- Reduced annual vendor costs by more than 50%.
+- Optimized CI/CD build time by approximately 70%.
+- Integrated multiple fintech and telecommunications partners.
 
-## 🚀 Professional Experience
+## Tech Stack
 
-### Software Engineer — JULO
+### Languages & Frameworks
 
-- Developed and maintained backend services
-  supporting financial technology applications.
+![Skills](https://skillicons.dev/icons?i=python,go,django,fastapi,php,laravel,java,js)
 
-- Improved customer onboarding and underwriting
-  workflows.
+### Database & Messaging
 
-- Integrated financial services with external
-  partners through RESTful APIs.
+![Skills](https://skillicons.dev/icons?i=postgres,mysql,redis,rabbitmq)
 
-- Contributed to AI-powered document verification
-  automation.
+### Cloud & Infrastructure
 
-- Worked with distributed backend services,
-  asynchronous processing, and cloud infrastructure.
+![Skills](https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,nginx,linux,jenkins)
 
-## 🎯 Areas of Interest
+### Development Tools
+
+![Skills](https://skillicons.dev/icons?i=git,github,vscode,neovim)
+
+---
+
+## Areas of Expertise
 
 - Backend Engineering
 - Distributed Systems
-- Financial Technology
+- REST API Design
 - System Design
-- Cloud Infrastructure
-- API Architecture
+- Financial Technology
+- Database Optimization
+- CI/CD Automation
+- Production Reliability
+- Third-party Integrations
 
-## 📫 Connect With Me
+## Currently Exploring
 
-- GitHub: github.com/jakaCakrawala
-- LinkedIn: [Your LinkedIn URL]
-- Email: [Your Professional Email]
+- Kubernetes and Cilium
+- eBPF
+- Infrastructure as Code
+- AI Agents and RAG
+- Golang Microservices
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark" />
+</p>
+
+## Contribution Graph
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=github-dark)](https://github.com/YOUR_USERNAME)
+
+---
+
+## Connect With Me
+
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:jakacakrawala14@gmail.com)
+
+---
+
+<p align="center">
+Engineering with reliability, ownership, and integrity.
+</p>
