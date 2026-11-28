@@ -25,10 +25,16 @@ distributed services, and cloud infrastructure.
 
 ## Engineering Impact
 
-- Improved regulatory reporting reliability from 5% to 95%.
-- Reduced annual vendor costs by more than 50%.
-- Optimized CI/CD build time by approximately 70%.
-- Integrated multiple fintech and telecommunications partners.
+| Initiative | Engineering Contribution | Business Impact |
+|---|---|---|
+| Regulatory Reporting | Re-architected regulatory data pipelines | 5% → 95% reporting success rate |
+| Liveness Verification | Led vendor migration, integration, and production rollout | 50%+ annual cost reduction |
+| CI/CD Modernization | Introduced Ruff, uv, and parallel test execution | ~70% build time reduction |
+| Onboarding & Underwriting | Optimized customer verification and application flows | 75% → 80–85%+ submission rate |
+| FinTech Integration | Designed and integrated partner APIs | 5+ ecosystem partners |
+| Agentic AI | Contributed to automated document verification | Reduced reliance on manual review |
+| Production Reliability | Owned production release execution | Controlled, low-risk deployments |
+
 
 ## Tech Stack
 
